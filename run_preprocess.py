@@ -1,7 +1,7 @@
 import boto3
 
 s3_bucket = "img-classification"
-account_id="982081072345"
+account_id="YOUR_AWS_ACCOUNT_ID"
 script_path = f"s3://{s3_bucket}/scripts/preprocess.py"
 input_data_path = f"s3://{s3_bucket}/datasets/"
 output_data_path = f"s3://{s3_bucket}/processed/"
